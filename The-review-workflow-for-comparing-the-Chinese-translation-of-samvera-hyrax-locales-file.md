@@ -9,7 +9,15 @@ Here is the url for this example: https://github.com/samvera/hyrax/compare/81865
 
 3. After the Comparing changes result page loaded,
 click “Files changed” tab —> search “hyrax.zh.yml” —> click “load diff” under config/locales/hyrax.zh.yml,
-
 The result page shows the new added/removed lines and their line number for hyax.zh.yml file between two commits time period(For the above example, from Apr. 14th to Aug. 23rd) which would be easy to review and compare the changes.
+
+4. See missing internationalization keys:   
+https://github.com/samvera/hyrax/wiki/Testing-internationalization-(i18n)-support
+
+5. Review and edit the translation.
+
+6. Add new updates to hyax.zh.yml using YAML format.
+
+7. Run rubocop to make sure all tests passed.
 
 
